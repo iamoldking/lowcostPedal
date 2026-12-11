@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 430" role="img" class="dia"><style>text{font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+.tk{font-size:12px;fill:#6b7280} .lb{font-size:13px;fill:#1f2328} .an{font-size:13px}
+.dia text{font-size:17px;text-anchor:middle;fill:#1f2328} .dia .sm{font-size:14px;fill:#6b7280} .dia .l{text-anchor:start} .dia .big{font-size:19px;font-weight:600}
+.dia rect{fill:#fff;stroke:#9aa3ad;stroke-width:1.4} .dia .mcu{fill:#eaf1fd;stroke:#2f6fdb} .dia .rly{fill:#fdf1e8;stroke:#e07b39}
+.dia .pw{fill:#f3f4f6} .dia .hud{fill:#eef7f1;stroke:#2e9d5b} .dia .ext{fill:#f3f4f6;stroke-dasharray:5 4}
+.ln{fill:none;stroke:#4b5563;stroke-width:1.6}
+rect.bg{fill:#fff;stroke:none}
+.pin text{font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+.pin .pt{font-size:20px;font-weight:600;text-anchor:middle;fill:#1f2328} .pin .ps{font-size:13px;text-anchor:middle;fill:#6b7280}
+.pin .pn{font-size:13px;font-weight:700;text-anchor:middle;fill:#fff} .pin .pl{font-size:15px;font-weight:600}
+.pin .pnote{font-size:12.5px;font-weight:400;fill:#6b7280} .pin .body{fill:#f3f4f6;stroke:#9aa3ad;stroke-width:1.4}</style><rect class="bg" x="0" y="0" width="100%" height="100%"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4b5563"/></marker></defs>
+<g class="bx"><rect x="300" y="14" width="160" height="44" rx="8" class="pw"/><text x="380" y="41">電源 12 V → 5 V</text></g>
+<g class="bx"><rect x="270" y="120" width="220" height="120" rx="10" class="mcu"/><text x="380" y="172" class="big">Arduino Nano</text><text x="380" y="196" class="sm">定速程式（PID、安全檢查）</text></g>
+<g class="bx"><rect x="10" y="116" width="200" height="64" rx="8"/><text x="110" y="142">定速撥桿</text><text x="110" y="164" class="sm">ON/OFF·SET·RES·CANCEL</text></g>
+<g class="bx"><rect x="10" y="300" width="200" height="56" rx="8"/><text x="110" y="324">原廠油門踏板</text><text x="110" y="344" class="sm">兩路感測器</text></g>
+<g class="bx"><rect x="320" y="372" width="170" height="48" rx="8"/><text x="405" y="394">實體總開關</text><text x="405" y="412" class="sm">關＝跟原廠一樣</text></g>
+<g class="bx"><rect x="560" y="120" width="180" height="56" rx="8"/><text x="650" y="144">CAN 控制器</text><text x="650" y="164" class="sm">MCP2515 + 收發器</text></g>
+<g class="bx"><rect x="560" y="210" width="180" height="40" rx="8" class="ext"/><text x="650" y="235">車上 CAN</text></g>
+<g class="bx"><rect x="780" y="196" width="150" height="68" rx="8" class="hud"/><text x="855" y="222">HUD 顯示器</text><text x="855" y="244" class="sm">車速·定速·提示音</text></g>
+<g class="bx"><rect x="320" y="282" width="170" height="64" rx="8" class="rly"/><text x="405" y="308">繼電器</text><text x="405" y="328" class="sm">原廠踏板 ⇄ 板子輸出</text></g>
+<g class="bx"><rect x="560" y="290" width="180" height="48" rx="8" class="ext"/><text x="650" y="319">引擎 ECU</text></g>
+<g class="bx"><rect x="560" y="30" width="180" height="40" rx="8" class="ext"/><text x="650" y="55">LED：待命 / 定速</text></g>
+<path d="M380 58 V118" class="ln" marker-end="url(#a)"/><text x="388" y="94" class="sm l">5 V</text>
+<path d="M220 36 H298" class="ln" marker-end="url(#a)"/><text x="220" y="28" class="sm l">車 12 V</text>
+<path d="M210 148 H268" class="ln" marker-end="url(#a)"/>
+<path d="M490 148 H558" class="ln" marker-start="url(#a)" marker-end="url(#a)"/><text x="524" y="140" class="sm">SPI</text>
+<path d="M650 176 V208" class="ln" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M740 230 H778" class="ln" marker-end="url(#a)"/>
+<path d="M490 135 C530 135 530 50 558 50" class="ln" marker-end="url(#a)"/>
+<path d="M210 328 H240 V314 H318" class="ln" marker-end="url(#a)"/>
+<path d="M240 314 V200 H268" class="ln" marker-end="url(#a)"/><text x="246" y="268" class="sm l">讀踏板</text>
+<path d="M405 240 V280" class="ln" marker-end="url(#a)"/><text x="412" y="264" class="sm l">2 路輸出</text>
+<path d="M405 370 V348" class="ln" marker-end="url(#a)"/>
+<path d="M490 314 H558" class="ln" marker-end="url(#a)"/>
+</svg>

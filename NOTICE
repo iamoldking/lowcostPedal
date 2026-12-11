@@ -1,0 +1,5 @@
+lowcostPedal
+
+This product includes software derived from "cruiseControl" (nolcd.ino) by drcat
+(https://github.com/dkotin/cruiseControl), licensed under the Apache License, Version 2.0.
+The derived files were modified for the lowcostPedal board and the Toyota Town Ace.

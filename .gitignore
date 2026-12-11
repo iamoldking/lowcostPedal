@@ -1,0 +1,6 @@
+.DS_Store
+# Arduino build output
+build/
+*.hex
+*.elf
+z.to_delete/
